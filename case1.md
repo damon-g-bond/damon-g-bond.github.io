@@ -18,7 +18,7 @@ This analysis looks into a synthetic sales transaction dataset to uncover answer
 * How are our total sales spread across our pricing tiers?
 * What is our revenue trend over the past year (2025)? Profit? Where are the monthly inflection points?
   
----
+<hr style="border: 1px solid black;">
 
 ## Key Outcomes
 
@@ -28,7 +28,7 @@ To stay on track while wearing both client and developer hats, I've settled on k
 * Improve listed key skills
 * Build on business intelligence terminology and data extraction concepts
 
----
+<hr style="border: 1px solid black;">
 
 ## Dashboard and Findings
 
@@ -89,7 +89,7 @@ As with any project undertaking, there are things I'd like to improve on and exp
 * Multi-page visuals for increased depth (e.g., a page dedicated to how discounts/other contributors factor in)
 * Making success indicators more immediately apparent on the visual, not the report
 
----
+<hr style="border: 1px solid black;">
 
 ## Key Skills Improved
 
