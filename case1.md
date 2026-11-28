@@ -54,8 +54,8 @@ Knowing this, **are we hitting our expected revenue/profit target?** Years 2022 
 the years of 2023 and 2024 underperformed. The margin between 2024's performance and target expectations is substantially larger than 2023's margin.
 Notably, 2025's revenue and profit exceed the targets of both 2024 and 2023. There may be a change in operations that correlates to this.
 
-| Year | Total Revenue & Gross Profit      | Target                                                                   | 
-| ---- | --------------------------------  | ------------------------------------------------------------------------ |
+| Year | Total Revenue & Gross Profit      | Target                                                               | 
+| ---- | --------------------------------  | -------------------------------------------------------------------- |
 | 2022 | $2.01M,  $406.58K                 | <span style="color: green;">$1.91M,  $386.25K</span>                 |
 | 2023 | $2.02M,  $401.26K                 | <span style="color: red;">$2.21M,  $447.24K</span>                   |
 | 2024 | $1.9M,  $382.80K                  | <span style="color: red;">$2.22M,  $441.39K</span>                   |
@@ -63,9 +63,9 @@ Notably, 2025's revenue and profit exceed the targets of both 2024 and 2023. The
 
 **Electronics and furniture** consistently generate the most profit amongst the categories. Knowing this, we should consider:
 
-* Further investigate customer demographics within these categories 
-* Put more marketing focus on these drivers
-* Add savings bundles with our lower profit category items (e.g., furniture & appliance discount bundles)
+* Further investigating customer demographics within these categories 
+* Putting more marketing focus on these drivers
+* Adding savings bundles with our lower profit category items (e.g., furniture & appliance discount bundles)
 
 Pricing tiers are divided based on percentiles of the dataset's profit (10th, 25th, 50th, 75th and 90th respectively). Knowing this,
 the majority of our customers are **moderate spenders**, historically spending between 70 to 197 dollars. I suggest further analyzing 
@@ -86,7 +86,8 @@ As with any project undertaking, there are things I'd like to improve on and exp
 
 * More varied and targeted SQL queries (CTEs, Window functions, more optimized querying)
 * More in-depth suggestions
-* Multi-page visuals for increased depth (e.g., a page dedicated to how discounts factor in)
+* Multi-page visuals for increased depth (e.g., a page dedicated to how discounts/other contributors factor in)
+* Making success indicators more immediately apparent on the visual, not the report
 
 ---
 
