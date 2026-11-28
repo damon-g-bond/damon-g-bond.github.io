@@ -56,10 +56,10 @@ Notably, 2025's revenue and profit exceed the targets of both 2024 and 2023. The
 
 | Year | Total Revenue & Gross Profit      | Target                                                                   | 
 | ---- | --------------------------------  | ------------------------------------------------------------------------ |
-| 2022 | $2.01M,  $406.58K                 | <span style="color: darkgreen;">$1.91M,  $386.25K</span>                 |
-| 2023 | $2.02M,  $401.26K                 | <span style="color: darkred;">$2.21M,  $447.24K</span>                   |
-| 2024 | $1.9M,  $382.80K                  | <span style="color: darkred;">$2.22M,  $441.39K</span>                   |
-| 2025 | $2.30M,  $454.80K                 | <span style="color: darkgreen;">$1.31M,  $421.08K</span>                 |
+| 2022 | $2.01M,  $406.58K                 | <span style="color: green;">$1.91M,  $386.25K</span>                 |
+| 2023 | $2.02M,  $401.26K                 | <span style="color: red;">$2.21M,  $447.24K</span>                   |
+| 2024 | $1.9M,  $382.80K                  | <span style="color: red;">$2.22M,  $441.39K</span>                   |
+| 2025 | $2.30M,  $454.80K                 | <span style="color: green;">$1.31M,  $421.08K</span>                 |
 
 **Electronics and furniture** consistently generate the most profit amongst the categories. Knowing this, we should consider:
 
