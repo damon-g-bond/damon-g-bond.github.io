@@ -95,5 +95,5 @@ As with any project undertaking, there are things I'd like to improve on and exp
  * Refining business questions
  * Extracting meaningful data
  * Cleaning data
- * Visualizing data
+ * Visualizing data (3-30-300 framework)
  * Creating data stories to inform decision making
