@@ -54,12 +54,12 @@ Knowing this, **are we hitting our expected revenue/profit target?** Years 2022 
 the years of 2023 and 2024 underperformed. The margin between 2024's performance and target expectations is substantially larger than 2023's margin.
 Notably, 2025's revenue and profit exceed the targets of both 2024 and 2023. There may be a change in operations that correlates to this.
 
-| Year | Total Revenue & Gross Profit      | Target                                   | 
-| ---- | --------------------------------  | ---------------------------------------- |
-| 2022 | $2.01M,  $406.58K                 | $1.91M,  $386.25K                        |
-| 2023 | $2.02M,  $401.26K                 | $2.21M,  $447.24K                        |
-| 2024 | $1.9M,  $382.80K                  | $2.22M,  $441.39K                        |
-| 2025 | $2.30,  $454.80K                  | $1.31M,  $421.08K                        |
+| Year | Total Revenue & Gross Profit      | Target                                                                   | 
+| ---- | --------------------------------  | ------------------------------------------------------------------------ |
+| 2022 | $2.01M,  $406.58K                 | <span style="color: darkgreen;">$1.91M,  $386.25K</span>                 |
+| 2023 | $2.02M,  $401.26K                 | <span style="color: darkred;">$2.21M,  $447.24K</span>                   |
+| 2024 | $1.9M,  $382.80K                  | <span style="color: darkred;">$2.22M,  $441.39K</span>                   |
+| 2025 | $2.30M,  $454.80K                 | <span style="color: darkgreen;">$1.31M,  $421.08K</span>                 |
 
 **Electronics and furniture** consistently generate the most profit amongst the categories. Knowing this, we should consider:
 
@@ -78,10 +78,15 @@ Finally turning attention to our **revenue and profit trends during 2025**, The 
 
 ### Areas for Improvement and Reflection
 
-As with any project endeavor, there are things I'd like to improve on and explore:
+With this being my first end-to-end project, I've gained practical experience using my toolkit: getting familiar with the data in Excel, finding duplicates, blanks, and NULLs in SQL and so on. While the data prepping and coding practice was undoubtedly important, I realized a big takeaway as I shifted towards deciding what to visualize. 
+
+I realized that the **analyst** portion of the title is arguably more important to intentionally hone than the data portion. To clarify, thinking like an analyst and arguing what decisions should be made based on the data is imperative (at least compared to learning syntax, which will come with time). I'll be applying these reflections moving forward in my career.  
+
+As with any project undertaking, there are things I'd like to improve on and explore:
 
 * More varied and targeted SQL queries (CTEs, Window functions, more optimized querying)
 * More in-depth suggestions
+* Multi-page visuals for increased depth (e.g., a page dedicated to how discounts factor in)
 
 ---
 
