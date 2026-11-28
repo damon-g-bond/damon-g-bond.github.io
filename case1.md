@@ -28,8 +28,6 @@ To stay on track while wearing both client and developer hats, I've settled on k
 * Improve listed key skills
 * Build on business intelligence terminology and data extraction concepts
 
----
-
 ## Dashboard and Findings
 
 ![Image of Case 1 Dashboard](/img/sales-transactions-dashboard.png)
