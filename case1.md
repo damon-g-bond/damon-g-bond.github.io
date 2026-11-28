@@ -48,7 +48,7 @@ following year one has a target of the previous year's revenue/profit plus a 10%
 | 2022 | N/A                               | 95% of Year One's R/P: $1.91M,  $386.25K |
 | 2023 | $2.01M,  $406.58K                 | $2.21M,  $447.24K                        |
 | 2024 | $2.02M,  $401.26K                 | $2.22M,  $441.39K                        |
-| 2025 | $1.9M,  $382.80K                  | $1.31M,  $421.08K                        |
+| 2025 | $1.90M,  $382.80K                 | $1.31M,  $421.08K                        |
 
 Knowing this, **are we hitting our expected revenue/profit target?** Years 2022 and 2025 exceeded expectations while
 the years of 2023 and 2024 underperformed. The margin between 2024's performance and target expectations is substantially larger than 2023's margin.
@@ -58,7 +58,7 @@ Notably, 2025's revenue and profit exceed the targets of both 2024 and 2023. The
 | ---- | --------------------------------  | -------------------------------------------------------------------- |
 | 2022 | $2.01M,  $406.58K                 | <span style="color: green;">$1.91M,  $386.25K</span>                 |
 | 2023 | $2.02M,  $401.26K                 | <span style="color: red;">$2.21M,  $447.24K</span>                   |
-| 2024 | $1.9M,  $382.80K                  | <span style="color: red;">$2.22M,  $441.39K</span>                   |
+| 2024 | $1.90M,  $382.80K                 | <span style="color: red;">$2.22M,  $441.39K</span>                   |
 | 2025 | $2.30M,  $454.80K                 | <span style="color: green;">$1.31M,  $421.08K</span>                 |
 
 **Electronics and furniture** consistently generate the most profit amongst the categories. Knowing this, we should consider:
