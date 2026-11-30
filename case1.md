@@ -89,6 +89,8 @@ As with any project undertaking, there are things I'd like to improve on and exp
 * Multi-page visuals for increased depth (e.g., a page dedicated to how discounts/other contributors factor in)
 * Making success indicators more immediately apparent on the visual, not the report
 
+<a href="https://github.com/damon-g-bond/retail-sales-analysis/tree/main" class="button is-primary is-rounded">View Code on GitHub</a>
+
 ---
 
 ## Key Skills Improved
