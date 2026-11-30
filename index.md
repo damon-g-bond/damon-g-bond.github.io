@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Hi, I'm Damon.
-subtitle: I'm an aspiring Data Analyst who gleans decisions from data.
+subtitle: I'm a Data Analyst who gleans decisions from data.
 gallery: case_gallery
 ---
 
